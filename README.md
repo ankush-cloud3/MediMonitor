@@ -13,12 +13,9 @@ A Java and MySQL classroom project with a browser-based workspace for patient re
 
 [Quick start](#quick-start) · [Demo walkthrough](#demo-walkthrough) · [Architecture](#architecture) · [API](#api) · [Study guide](JAVA_STUDY_GUIDE.md)
 
-<img src="frontend/assets/doctor-workstation.png" alt="Doctor working at a computer, from the MediMonitor sign-in screen" width="640">
 
 </div>
-
-> [!IMPORTANT]
-> **Educational demo only.** Use fictional records on a local machine. The sample accounts have a public password and share access to clinic records. The alert rules illustrate programming concepts and are unsuitable for clinical decisions.
+<img src="docs/banner.png" alt="MediMonitor" width="100%">
 
 ## What you can do
 
