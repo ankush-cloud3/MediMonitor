@@ -1,0 +1,35 @@
+# Local credentials and overrides
+.env
+.env.*
+!.env.example
+*.env
+*.pem
+*.key
+*.p12
+*.jks
+application-local.properties
+application-local.yml
+application-local.yaml
+
+# Build outputs and logs
+backend/target/
+run/*.jar
+*.class
+*.log
+*.zip
+
+# Local exports and database backups
+*.csv
+*.sql.gz
+*.dump
+*.bak
+backups/
+exports/
+
+# Editor and OS files
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
